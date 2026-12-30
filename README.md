@@ -4,6 +4,7 @@ Local-first Python automation utilities, PDF/Excel data-cleaning pipelines, FFmp
 
 ### Free In-Browser Tools (100% Client-Side, Zero Upload)
 - **[CSV Conflict Checker](https://ljr545.github.io/batchdesk-pro/tool/csv-conflict-checker.html)** — Merge CSVs, preserve leading zeros (`0001`), and isolate conflicting IDs before opening in Excel.
+- **[CSV UTF-8 BOM & Garbled Chinese Fixer](https://ljr545.github.io/batchdesk-pro/tool/csv-encoding-bom-fixer.html)** — Auto-detect UTF-8 / GB18030(GBK) and export Excel-safe UTF-8-BOM CSVs without garbled characters.
 - **[Bilingual SRT Merger, Time-Shifter & Cleaner](https://ljr545.github.io/batchdesk-pro/tool/srt-bilingual-cleaner.html)** — Shift subtitle timing (±ms), merge two language tracks (e.g. EN + ZH), strip HTML/ASS tags, and fix overlaps locally.
 
 ### Open-Source & Instant Downloads
