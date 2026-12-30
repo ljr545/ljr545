@@ -11,6 +11,7 @@ Local-first Python automation utilities, Excel/CSV/PDF data-cleaning tools, FFmp
 - **[`batchdesk-pro`](https://github.com/ljr545/batchdesk-pro)** — Zero-dependency Excel/CSV folder merger & conflict auditor (`.xlsx` + `.csv` → 5-sheet `.xlsx` + HTML audit report).
 - **[`csv-bom-fixer`](https://github.com/ljr545/csv-bom-fixer)** — Batch CLI & browser fixer for Excel garbled Chinese/Unicode CSV files.
 - **[`bilingual-srt-toolkit`](https://github.com/ljr545/bilingual-srt-toolkit)** — Python CLI & browser tool for bilingual SRT subtitle merging, shifting, and FFmpeg prep.
+- **[`pdf-table-audit-kit`](https://github.com/ljr545/pdf-table-audit-kit)** — Zero-dependency QA auditor for CSV tables extracted from digital PDFs (flags duplicates, stripped leading zeros, bad amounts & formula injection).
 - **[`desk-organizer-3d-stl`](https://github.com/ljr545/desk-organizer-3d-stl)** — Free 22mm clamp-on cable comb STL sample + 3-in-1 support-free desk organizer STL showcase.
 
 ### Instant Downloads (Payhip / PayPal)
